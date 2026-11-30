@@ -7,8 +7,8 @@ const CONFIG = {
   PICKEM_EXTRA_SCHOOLS: ['Tulsa', 'Nebraska', 'Oklahoma State'],
   EBAY_CARD_CATEGORY: '212', // eBay "Sports Trading Cards"
   BACKEND_VERSION: '2026-10-26',
-  // Score alerts (Supabase "Offsite WMS" project, ocq-* functions). The public key is safe to publish.
-  PUSH_URL: 'https://ulclsqwgyvrqjalrmfhr.supabase.co/functions/v1/ocq-subscribe',
+  // Score alerts (Supabase "LWH Companion" project, ocq-* functions; moved from Offsite WMS Nov 2026). The public key is safe to publish.
+  PUSH_URL: 'https://tjivcqxnkftujceumdtx.supabase.co/functions/v1/ocq-subscribe',
   PUSH_KEY: 'BPqlQBOLfUTylrGIeo53w4_ZPzatDoGbB8jLCGxmEdqPakOAIuVmLqo-2PvOnUlkZeBjd82gX4g8hQhDQbmkurQ' // gas/Code.gs version this app expects
 };
 
